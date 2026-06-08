@@ -1,0 +1,47 @@
+# fairy-cli — actions.toml
+
+[[actions]]
+intent = "news"
+description = "Tóm tắt tin tức mới nhất"
+keywords = ["đọc báo", "xem báo", "tin tức", "báo hôm nay", "xem tin", "tin mới"]
+type = "inline"
+
+[[actions]]
+intent = "music"
+description = "Nghe nhạc"
+keywords = ["nghe nhạc", "mở nhạc", "bật nhạc", "music"]
+type = "url"
+target = "https://open.spotify.com"
+
+[[actions]]
+intent = "youtube"
+description = "Xem YouTube"
+keywords = ["xem youtube", "mở youtube", "xem video"]
+type = "url"
+target = "https://youtube.com"
+
+[[actions]]
+intent = "email"
+description = "Kiểm tra email"
+keywords = ["kiểm tra email", "xem email", "mở mail", "check mail"]
+type = "url"
+target = "https://mail.google.com"
+
+[[actions]]
+intent = "maps"
+description = "Xem bản đồ"
+keywords = ["xem bản đồ", "mở maps", "tìm đường", "bản đồ"]
+type = "url"
+target = "https://maps.google.com"
+
+[[actions]]
+intent = "weather"
+description = "Xem thời tiết"
+keywords = ["thời tiết", "xem thời tiết", "trời hôm nay", "thời tiết ở", "nhiệt độ"]
+type = "inline"
+
+[[actions]]
+intent = "date"
+description = "Xem ngày tháng và lịch âm"
+keywords = ["hôm nay ngày mấy", "ngày hôm nay", "lịch âm", "âm lịch hôm nay", "ngày mấy"]
+type = "inline"
